@@ -1,0 +1,394 @@
+2026-01-05 11:52:59 | INFO     | data         | no-correlation-id | Loaded 3502 feature records
+2026-01-05 11:53:25 | INFO     | data         | no-correlation-id | Loaded 3502 feature records
+2026-01-05 11:54:05 | INFO     | data         | no-correlation-id | Loaded 3502 feature records
+2026-01-05 11:54:05 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 11:54:05 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 11:54:06 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 11:54:06 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 11:54:06 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 11:54:06 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 11:54:06 | INFO     | autoencoder  | no-correlation-id | Model loaded from models/autoencoder.h5
+2026-01-05 11:54:06 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 11:54:06 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 11:54:06 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3502}
+2026-01-05 11:54:06 | INFO     | system       | no-correlation-id | Feature data loaded: 3502 records
+2026-01-05 11:54:06 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 11:54:06 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 11:54:06 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 11:54:06 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 11:54:06 | ERROR    | data         | no-correlation-id | get_account_stats(1001.0, 4001.0) failed: [ACCOUNT_NOT_FOUND] Account not found: Customer 1001.0, Account 4001.0
+2026-01-05 11:54:06 | INFO     | transaction  | no-correlation-id | Transaction analysis started - Customer: 1001.0, Account: 4001.0, Amount: 1000.0, Type: L
+2026-01-05 11:54:06 | ERROR    | data         | no-correlation-id | get_account_stats(1001.0, 4001.0) failed: [ACCOUNT_NOT_FOUND] Account not found: Customer 1001.0, Account 4001.0
+2026-01-05 11:54:06 | WARNING  | transaction  | no-correlation-id | Unknown account: 1001.0/4001.0, using defaults
+2026-01-05 11:54:06 | INFO     | decision     | no-correlation-id | Rule engine flagged transaction: 1 violations
+2026-01-05 11:54:07 | INFO     | performance  | no-correlation-id | isolation_forest prediction completed in 102.79ms
+2026-01-05 11:54:07 | INFO     | performance  | no-correlation-id | autoencoder prediction completed in 879.18ms
+2026-01-05 11:54:07 | INFO     | transaction  | no-correlation-id | Transaction flagged for confirmation: 1 reasons
+2026-01-05 11:54:07 | INFO     | transaction  | no-correlation-id | Transaction analysis completed - Status: AWAITING_USER_CONFIRMATION, Risk Score: -0.0457, Reasons: 1 flags
+2026-01-05 11:54:07 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 11:54:07 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 11:57:33 | INFO     | data         | no-correlation-id | Loaded 3502 feature records
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 11:57:34 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 11:57:34 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 11:57:34 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 11:57:34 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 11:57:34 | INFO     | autoencoder  | no-correlation-id | Model loaded from models/autoencoder.h5
+2026-01-05 11:57:34 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 11:57:34 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3502}
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | Feature data loaded: 3502 records
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 11:57:34 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 11:57:34 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 11:57:34 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 11:57:34 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 11:58:40 | INFO     | api          | cf88916a | Request started: GET /health
+2026-01-05 11:58:40 | INFO     | api          | cf88916a | Request completed: 200 in 6.95ms
+2026-01-05 11:58:49 | INFO     | api          | b5009366 | Request started: POST /api/v1/session/clear
+2026-01-05 11:58:49 | INFO     | session      | b5009366 | All session and cache data cleared
+2026-01-05 11:58:49 | INFO     | api          | b5009366 | Request completed: 200 in 3.75ms
+2026-01-05 11:59:41 | INFO     | api          | 8220c7b7 | Request started: POST /api/v1/transaction/analyze
+2026-01-05 11:59:41 | INFO     | transaction  | 8220c7b7 | Transaction analysis started - Customer: 1001.0, Account: 4001.0, Amount: 1000.0, Type: L
+2026-01-05 11:59:41 | ERROR    | data         | 8220c7b7 | get_account_stats(1001.0, 4001.0) failed: [ACCOUNT_NOT_FOUND] Account not found: Customer 1001.0, Account 4001.0
+2026-01-05 11:59:41 | WARNING  | transaction  | 8220c7b7 | Unknown account: 1001.0/4001.0, using defaults
+2026-01-05 11:59:41 | INFO     | decision     | 8220c7b7 | Rule engine flagged transaction: 1 violations
+2026-01-05 11:59:41 | INFO     | performance  | 8220c7b7 | isolation_forest prediction completed in 36.90ms
+2026-01-05 11:59:42 | INFO     | performance  | 8220c7b7 | autoencoder prediction completed in 437.16ms
+2026-01-05 11:59:42 | INFO     | transaction  | 8220c7b7 | Transaction flagged for confirmation: 1 reasons
+2026-01-05 11:59:42 | INFO     | transaction  | 8220c7b7 | Transaction analysis completed - Status: AWAITING_USER_CONFIRMATION, Risk Score: -0.0457, Reasons: 1 flags
+2026-01-05 11:59:42 | INFO     | api          | 8220c7b7 | Request completed: 200 in 490.50ms
+2026-01-05 12:00:14 | INFO     | api          | 88bee0c8 | Request started: POST /api/v1/transaction/analyze
+2026-01-05 12:00:14 | INFO     | transaction  | 88bee0c8 | Transaction analysis started - Customer: 4424492.0, Account: 14424492014.0, Amount: 1000.0, Type: L
+2026-01-05 12:00:14 | INFO     | performance  | 88bee0c8 | isolation_forest prediction completed in 38.52ms
+2026-01-05 12:00:14 | INFO     | performance  | 88bee0c8 | autoencoder prediction completed in 128.81ms
+2026-01-05 12:00:14 | INFO     | transaction  | 88bee0c8 | Transaction approved
+2026-01-05 12:00:14 | INFO     | transaction  | 88bee0c8 | Transaction analysis completed - Status: APPROVED, Risk Score: -0.0539, Reasons: 0 flags
+2026-01-05 12:00:14 | INFO     | api          | 88bee0c8 | Request completed: 200 in 181.98ms
+2026-01-05 12:01:30 | INFO     | api          | 8eee9016 | Request started: GET /api/v1/account/limits/4424492/14424492014
+2026-01-05 12:01:30 | INFO     | api          | 8eee9016 | Request completed: 200 in 8.73ms
+2026-01-05 12:07:34 | INFO     | system       | no-correlation-id | Periodic cleanup: 1 entries removed
+2026-01-05 12:11:39 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 12:11:39 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 12:11:39 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 12:11:39 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 12:11:50 | INFO     | data         | no-correlation-id | Loaded 3502 feature records
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 12:11:50 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 12:11:50 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 12:11:50 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 12:11:50 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 12:11:50 | INFO     | autoencoder  | no-correlation-id | Model loaded from models/autoencoder.h5
+2026-01-05 12:11:50 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 12:11:50 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3502}
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | Feature data loaded: 3502 records
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 12:11:50 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 12:11:50 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 12:11:50 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 12:11:50 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | ISOLATION FOREST MODEL TRAINING
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | Successfully loaded 3944 rows from database featured data: data/db_featured_engineered_data.csv
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | Training data: 3944 rows, 26 features
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | Model saved: models\isolation_forest.pkl
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | Scaler saved: models\isolation_forest_scaler.pkl
+2026-01-05 13:42:19 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | ISOLATION FOREST MODEL TRAINING
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | Successfully loaded 3944 rows from database featured data: data/db_featured_engineered_data.csv
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | Training data: 3944 rows, 26 features
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | Model saved: models\isolation_forest.pkl
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | Scaler saved: models\isolation_forest_scaler.pkl
+2026-01-05 13:43:28 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | ISOLATION FOREST MODEL TRAINING
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | Successfully loaded 3944 rows from database featured data: data/db_featured_engineered_data.csv
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | Training data: 3944 rows, 26 features
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | Model saved: backend/model\isolation_forest.pkl
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | Scaler saved: backend/model\isolation_forest_scaler.pkl
+2026-01-05 13:45:27 | INFO     | model        | no-correlation-id | ==================================================
+2026-01-05 13:52:14 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:52:14 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:52:14 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:52:14 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:52:14 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:52:14 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:52:14 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:52:15 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:52:15 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:52:15 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:52:15 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:52:15 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:52:15 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:52:15 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:52:15 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:52:15 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:52:15 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:52:15 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:52:22 | INFO     | api          | 9156d2a7 | Request started: GET /health
+2026-01-05 13:52:22 | INFO     | api          | 9156d2a7 | Request completed: 200 in 22.88ms
+2026-01-05 13:52:25 | INFO     | api          | 3b1cf6a2 | Request started: GET /health
+2026-01-05 13:52:25 | INFO     | api          | 3b1cf6a2 | Request completed: 200 in 1.34ms
+2026-01-05 13:52:45 | INFO     | api          | c772b1f3 | Request started: POST /api/v1/transaction/analyze
+2026-01-05 13:52:45 | INFO     | transaction  | c772b1f3 | Transaction analysis started - Customer: 4424492.0, Account: 14424492014.0, Amount: 5000.0, Type: S
+2026-01-05 13:52:45 | INFO     | transaction  | c772b1f3 | Foreign country detected: Germany
+2026-01-05 13:52:45 | INFO     | performance  | c772b1f3 | isolation_forest prediction completed in 55.04ms
+2026-01-05 13:52:45 | INFO     | performance  | c772b1f3 | autoencoder prediction completed in 326.53ms
+2026-01-05 13:52:45 | INFO     | transaction  | c772b1f3 | Transaction approved
+2026-01-05 13:52:45 | INFO     | transaction  | c772b1f3 | Transaction analysis completed - Status: APPROVED, Risk Score: -0.0123, Reasons: 0 flags
+2026-01-05 13:52:45 | INFO     | api          | c772b1f3 | Request completed: 200 in 401.76ms
+2026-01-05 13:52:51 | INFO     | api          | 2bad3ee1 | Request started: GET /api/v1/account/limits/4424492/14424492014
+2026-01-05 13:52:51 | INFO     | api          | 2bad3ee1 | Request completed: 200 in 4.63ms
+2026-01-05 13:52:58 | INFO     | api          | d3d02b3f | Request started: POST /api/v1/transaction/analyze
+2026-01-05 13:52:58 | INFO     | transaction  | d3d02b3f | Transaction analysis started - Customer: 4424492.0, Account: 14424492014.0, Amount: 10000.0, Type: S
+2026-01-05 13:52:58 | INFO     | transaction  | d3d02b3f | Foreign country detected: Germany
+2026-01-05 13:52:58 | INFO     | decision     | d3d02b3f | Rule engine flagged transaction: 1 violations
+2026-01-05 13:52:58 | INFO     | performance  | d3d02b3f | isolation_forest prediction completed in 36.01ms
+2026-01-05 13:52:58 | INFO     | decision     | d3d02b3f | ML model flagged transaction: risk score 0.0137
+2026-01-05 13:52:59 | INFO     | performance  | d3d02b3f | autoencoder prediction completed in 148.45ms
+2026-01-05 13:52:59 | INFO     | transaction  | d3d02b3f | Transaction flagged for confirmation: 2 reasons
+2026-01-05 13:52:59 | INFO     | transaction  | d3d02b3f | Transaction analysis completed - Status: AWAITING_USER_CONFIRMATION, Risk Score: 0.0137, Reasons: 2 flags
+2026-01-05 13:52:59 | INFO     | api          | d3d02b3f | Request completed: 200 in 198.34ms
+2026-01-05 13:53:04 | INFO     | api          | 084b27c3 | Request started: GET /api/v1/account/limits/4424492/14424492014
+2026-01-05 13:53:04 | INFO     | api          | 084b27c3 | Request completed: 200 in 5.36ms
+2026-01-05 13:53:08 | INFO     | api          | fbb911d7 | Request started: GET /api/v1/account/limits/4424492/14424492014
+2026-01-05 13:53:08 | INFO     | api          | fbb911d7 | Request completed: 200 in 3.42ms
+2026-01-05 13:53:16 | INFO     | api          | e42f1956 | Request started: GET /api/v1/session/stats/4424492/14424492014
+2026-01-05 13:53:16 | INFO     | api          | e42f1956 | Request completed: 200 in 1.56ms
+2026-01-05 13:54:23 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 13:54:23 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 13:54:23 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 13:54:23 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 13:54:29 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:54:29 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:54:29 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:54:29 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:54:29 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:54:29 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:54:29 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:54:30 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:54:30 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:54:30 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:54:30 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:54:30 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:54:30 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:54:30 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:54:30 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:54:30 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:54:30 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:54:30 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:55:00 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 13:55:00 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 13:55:00 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 13:55:00 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 13:55:06 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:55:06 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:55:06 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:55:06 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:55:06 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:55:06 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:55:06 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:55:06 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:55:06 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:55:06 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:55:06 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:55:06 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:55:15 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 13:55:15 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 13:55:15 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 13:55:15 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 13:55:20 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:55:20 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:55:20 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:55:20 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:55:20 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:55:20 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:55:20 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:55:21 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:55:21 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:55:21 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:55:21 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:55:21 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:55:21 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:55:21 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:55:21 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:55:21 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:55:21 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:55:21 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:55:23 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 13:55:23 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 13:55:23 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 13:55:23 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 13:55:28 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:55:28 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:55:28 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:55:28 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:55:28 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:55:28 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:55:28 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:55:28 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:55:28 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:55:28 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:55:28 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:55:28 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:55:49 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 13:55:49 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 13:55:49 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 13:55:49 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 13:55:55 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:55:55 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:55:55 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:55:55 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:55:55 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:55:55 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:55:55 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:55:55 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:55:55 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:55:55 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:55:55 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:55:55 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 13:58:09 | INFO     | api          | 7776718d | Request started: POST /api/v1/session/clear
+2026-01-05 13:58:09 | INFO     | session      | 7776718d | All session and cache data cleared
+2026-01-05 13:58:09 | INFO     | api          | 7776718d | Request completed: 200 in 4.26ms
+2026-01-05 13:58:13 | INFO     | api          | 9ec200c5 | Request started: GET /api/v1/account/limits/4424492/14424492014
+2026-01-05 13:58:13 | INFO     | api          | 9ec200c5 | Request completed: 200 in 7.96ms
+2026-01-05 13:59:38 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 13:59:38 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 13:59:38 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 13:59:38 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 13:59:44 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 13:59:44 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 13:59:44 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 13:59:44 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 13:59:44 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 13:59:44 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 13:59:44 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 13:59:44 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 13:59:44 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 13:59:44 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 13:59:44 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 13:59:44 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 14:04:21 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 14:04:21 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 14:04:21 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 14:04:21 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 14:04:27 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 14:04:27 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 14:04:27 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 14:04:27 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 14:04:27 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 14:04:27 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 14:04:27 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 14:04:27 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 14:04:27 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 14:04:27 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 14:04:27 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 14:04:27 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 15:16:37 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 15:16:37 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 15:16:37 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 15:16:37 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 15:16:44 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 15:16:44 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 15:16:44 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 15:16:44 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 15:16:44 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 15:16:44 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 15:16:44 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 15:16:44 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 15:16:44 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 15:16:44 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 15:16:44 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 15:16:44 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 15:23:36 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 15:23:36 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 15:23:36 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 15:23:36 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 15:23:42 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 15:23:42 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 15:23:42 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 15:23:42 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 15:23:42 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 15:23:42 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 15:23:42 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 15:23:42 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 15:23:42 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 15:23:42 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 15:23:42 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 15:23:42 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 15:33:58 | INFO     | system       | no-correlation-id | Starting system shutdown...
+2026-01-05 15:33:58 | INFO     | system       | no-correlation-id | Periodic cache cleanup task cancelled
+2026-01-05 15:33:58 | INFO     | system       | no-correlation-id | System shutdown completed
+2026-01-05 15:33:58 | INFO     | api          | no-correlation-id | API shutdown completed
+2026-01-05 15:34:04 | INFO     | data         | no-correlation-id | Loaded 3944 feature records
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | === FRAUD DETECTION SYSTEM STARTUP ===
+2026-01-05 15:34:04 | INFO     | model        | no-correlation-id | Successfully loaded isolation forest model
+2026-01-05 15:34:04 | INFO     | model        | no-correlation-id | Successfully loaded feature scaler
+2026-01-05 15:34:04 | INFO     | model        | no-correlation-id | Model loaded with 26 features
+2026-01-05 15:34:04 | INFO     | health       | no-correlation-id | Health check: isolation_forest = loaded - {'features': 26}
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | Isolation Forest model loaded successfully
+2026-01-05 15:34:04 | INFO     | autoencoder  | no-correlation-id | Model loaded from backend/model\autoencoder.h5
+2026-01-05 15:34:04 | INFO     | health       | no-correlation-id | Health check: autoencoder = loaded
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | Autoencoder model loaded successfully
+2026-01-05 15:34:04 | INFO     | health       | no-correlation-id | Health check: feature_data = loaded - {'records': 3944}
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | Feature data loaded: 3944 records
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | System startup complete: 3/3 components loaded
+2026-01-05 15:34:04 | INFO     | health       | no-correlation-id | Health check: system = operational - {'components_loaded': '3/3'}
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | System startup completed successfully
+2026-01-05 15:34:04 | INFO     | transaction  | no-correlation-id | ML models set for transaction service
+2026-01-05 15:34:04 | INFO     | api          | no-correlation-id | API startup completed successfully
+2026-01-05 15:34:04 | INFO     | system       | no-correlation-id | Starting periodic cache cleanup task
+2026-01-05 16:10:58 | INFO     | api          | 7c92fb78 | Request started: POST /api/v1/pending/confirm/4424492/14424492014/4424492.0_14424492014.0_20260101123108877726
+2026-01-05 16:10:58 | ERROR    | pending      | 7c92fb78 | confirm_pending_transaction(4424492.0, 14424492014.0, 4424492.0_14424492014.0_20260101123108877726) failed: 404: No pending transactions for this account
+2026-01-05 16:10:58 | INFO     | api          | 7c92fb78 | Request completed: 404 in 7.34ms

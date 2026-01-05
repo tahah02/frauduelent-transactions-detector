@@ -1,0 +1,10 @@
+{
+  "threshold": 1.9000991631481305,
+  "mean": 0.09523070567390345,
+  "std": 0.6016228191580757,
+  "k": 3.0,
+  "n_samples": 3944,
+  "n_features": 31,
+  "training_date": "2026-01-05T13:47:16.833377",
+  "data_source": "data/db_featured_engineered_data.csv"
+}
